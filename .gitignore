@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store

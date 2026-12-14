@@ -1,0 +1,22 @@
+{
+  "name": "quantum-vs-prng-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive visual explainer contrasting Classical PRNGs with True Quantum Randomness (Hadamard gate & 50:50 Beam Splitter)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
